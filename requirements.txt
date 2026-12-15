@@ -1,0 +1,15 @@
+# Runtime requirements (Python 3.12 recommended).
+# Tested with torch 2.11.0+cu128, torchvision 0.26.0+cu128, OpenCV 5.0.0.
+# On a machine without an NVIDIA GPU, the CPU-only PyTorch wheels work too.
+torch>=2.0
+torchvision>=0.15
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=9.0
+PyYAML>=6.0
+requests>=2.28
+tqdm>=4.64
+matplotlib>=3.6
+pandas>=1.5
+seaborn>=0.12
+scipy>=1.10

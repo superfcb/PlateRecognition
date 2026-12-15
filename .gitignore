@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.spec.bak
+# The bundled runtime contains multi-GB DLLs; never commit it.
+_internal/
+# Packaged executables are distributed through Releases instead.
+/PlateRecognition.exe
+/PlateRecognition_legacy.exe
+# 44 MB demo clip: kept out of Git by default; delete this line to include it.
+/2.mp4
+.tmp/
+.build/
+.test-tmp/
+build/work/
+build/work_exe/
+build/__pycache__/
+dist/
+logs/
+results/
+text_demo.png
